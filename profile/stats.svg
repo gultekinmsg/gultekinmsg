@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Muhammed Said G&#252;ltekin's GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  (last year) : 3318, Total PRs: 23, Total PRs Merged: 13, Merged PRs Percentage: 56.52, Total PRs Reviewed: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 7, Total Commits  (last year) : 3318, Total PRs: 24, Total PRs Merged: 13, Merged PRs Percentage: 54.17, Total PRs Reviewed: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 171.5295534611841;
+        stroke-dashoffset: 170.90069239926513;
       }
     }
   
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >23</text>
+      >24</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >56.52 %</text>
+      >54.17 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
