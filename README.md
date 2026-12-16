@@ -1,9 +1,6 @@
 <h1 align="center">Hi 👋, I'm Muhammed</h1>
 <h3 align="center">I am a Software Engineer</h3>
 
-
--  I’m currently working for [Fairmoney](https://fairmoney.io/)
-
 ![Stats](./profile/stats.svg)
 
 <h3 align="left">Connect with me:</h3>
