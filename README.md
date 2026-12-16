@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammed</h1>
-<h3 align="center">I am an Software Engineer</h3>
+<h3 align="center">I am a Software Engineer</h3>
 
 
 -  I’m currently working for [Fairmoney](https://fairmoney.io/)
